@@ -1,0 +1,6 @@
+{
+  "name": "AUTOSPHERE",
+  "description": "Pakistan's responsive automotive marketplace to buy and sell used and new cars, compare specifications, read reviews, and shop auto store accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
